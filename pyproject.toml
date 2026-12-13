@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-rag-assistant"
+version = "0.1.0"
+description = "Dependency-free document retrieval and cited question answering"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+rag-assistant = "rag_assistant.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
