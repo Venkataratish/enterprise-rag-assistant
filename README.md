@@ -1,5 +1,18 @@
 # Enterprise RAG Assistant
 
+![Project card](card.png)
+
+[![CI](https://github.com/Venkataratish/enterprise-rag-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/Venkataratish/enterprise-rag-assistant/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/language-Python-blue.svg)
+
+## Evaluation / Proof
+
+| Item | Result |
+| --- | --- |
+| Tests | 5 passing |
+| Sample recall@2 | 1.0 |
+| Abstention | Weak evidence |
+| Retrieval | TF-IDF — no embeddings yet |
+
 A dependency-free document question-answering project that demonstrates the core
 retrieval-augmented generation (RAG) pipeline: document loading, chunking,
 retrieval, cited answers, abstention when evidence is weak, and retrieval
